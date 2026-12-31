@@ -14,3 +14,5 @@ I am learning how to use GitHub and manage coding projects.
 
 ## Author
 Computer Science Student
+
+I successfully created my first GitHub branch.
